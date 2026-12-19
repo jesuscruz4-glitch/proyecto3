@@ -1,0 +1,30 @@
+<ScrollView>
+  <StackLayout class="screen">
+    <Label text="Buscar lecturas" class="screen-title"></Label>
+    <Label text="Consulta el catálogo de la API Express." class="subtitle"></Label>
+    <GridLayout columns="*,auto" class="search-row">
+      <TextField
+        col="0"
+        [(ngModel)]="searchText"
+        hint="Título, autor o categoría"
+        returnKeyType="search"
+        (returnPress)="search()"
+        class="search-input"
+      ></TextField>
+      <Button col="1" text="Buscar" (tap)="search()" class="primary-button"></Button>
+    </GridLayout>
+    <Label *ngIf="loading" text="Buscando..." class="notice"></Label>
+    <Label *ngIf="error" [text]="error" textWrap="true" class="error"></Label>
+    <Label *ngIf="!loading && !error && books.length === 0" text="No hay resultados para esta búsqueda." class="notice"></Label>
+    <StackLayout *ngFor="let book of books" class="book-card">
+      <Label [text]="book.title" class="book-title"></Label>
+      <Label [text]="book.author + ' · ' + book.category" class="book-meta"></Label>
+      <Label [text]="book.description" textWrap="true" class="book-description"></Label>
+      <Button
+        [text]="isFavorite(book) ? '★ Quitar de favoritos' : '☆ Guardar como favorito'"
+        (tap)="toggleFavorite(book)"
+        class="secondary-button"
+      ></Button>
+    </StackLayout>
+  </StackLayout>
+</ScrollView>

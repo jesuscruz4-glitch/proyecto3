@@ -1,0 +1,16 @@
+<ScrollView>
+  <StackLayout class="screen">
+    <Label text="Mis favoritos" class="screen-title"></Label>
+    <Label text="Guarda lecturas en este dispositivo y envíalas a tu lista de lectura." class="subtitle" textWrap="true"></Label>
+    <Label *ngIf="favorites.length === 0" text="Aún no tienes favoritos. Busca lecturas y guárdalas aquí." class="notice" textWrap="true"></Label>
+    <StackLayout *ngFor="let book of favorites" class="book-card">
+      <Label [text]="book.title" class="book-title"></Label>
+      <Label [text]="book.author + ' · ' + book.category" class="book-meta"></Label>
+      <Label [text]="book.description" textWrap="true" class="book-description"></Label>
+      <GridLayout columns="*,*" rows="auto">
+        <Button col="0" text="Leer ahora" (tap)="read(book)" class="primary-button"></Button>
+        <Button col="1" text="Quitar" (tap)="removeFavorite(book)" class="secondary-button"></Button>
+      </GridLayout>
+    </StackLayout>
+  </StackLayout>
+</ScrollView>

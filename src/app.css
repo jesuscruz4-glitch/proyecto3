@@ -1,0 +1,106 @@
+Page {
+  background-color: #f5f7fb;
+  color: #172033;
+  font-family: sans-serif;
+}
+
+.app-shell {
+  background-color: #f5f7fb;
+}
+
+.navigation {
+  background-color: #17324d;
+  padding: 8 4;
+}
+
+.navigation Button {
+  background-color: transparent;
+  color: #ffffff;
+  font-size: 13;
+  padding: 8 5;
+}
+
+.screen {
+  padding: 18;
+}
+
+.screen-title {
+  color: #17324d;
+  font-size: 24;
+  font-weight: bold;
+  margin-bottom: 4;
+}
+
+.subtitle {
+  color: #607087;
+  font-size: 14;
+  margin-bottom: 14;
+}
+
+.search-row {
+  margin-bottom: 10;
+}
+
+.search-input,
+.settings-input {
+  background-color: #ffffff;
+  border-color: #d7deea;
+  border-width: 1;
+  border-radius: 8;
+  padding: 10;
+  margin: 4 0;
+}
+
+.primary-button {
+  background-color: #176b87;
+  border-radius: 8;
+  color: white;
+  font-weight: bold;
+  margin: 5 0;
+  padding: 10;
+}
+
+.secondary-button {
+  background-color: #e5eef5;
+  border-radius: 8;
+  color: #17324d;
+  margin: 4;
+  padding: 7;
+}
+
+.book-card {
+  background-color: #ffffff;
+  border-radius: 10;
+  margin: 7 0;
+  padding: 13;
+}
+
+.book-title {
+  color: #17324d;
+  font-size: 17;
+  font-weight: bold;
+}
+
+.book-meta {
+  color: #607087;
+  font-size: 13;
+  margin: 3 0;
+}
+
+.book-description {
+  color: #36445a;
+  font-size: 14;
+  margin: 6 0;
+}
+
+.notice {
+  color: #176b87;
+  font-size: 14;
+  margin: 10 0;
+}
+
+.error {
+  color: #b42318;
+  font-size: 14;
+  margin: 10 0;
+}

@@ -1,0 +1,25 @@
+<ScrollView>
+  <StackLayout class="screen">
+    <Label text="Ajustes" class="screen-title"></Label>
+    <Label text="Tu nombre y la URL de la API se guardan localmente." class="subtitle" textWrap="true"></Label>
+    <Label text="Nombre de usuario"></Label>
+    <TextField [(ngModel)]="username" hint="Tu nombre" class="settings-input"></TextField>
+    <Label text="URL base de Express / Ngrok"></Label>
+    <TextField
+      [(ngModel)]="apiBaseUrl"
+      hint="https://tu-url.ngrok-free.app"
+      autocapitalizationType="none"
+      autocorrect="false"
+      keyboardType="url"
+      class="settings-input"
+    ></TextField>
+    <Label
+      text="En Android emulador puedes usar http://10.0.2.2:3000. Para un teléfono, inicia Ngrok y pega aquí su URL HTTPS."
+      textWrap="true"
+      class="book-meta"
+    ></Label>
+    <Button text="Guardar ajustes" (tap)="save()" class="primary-button"></Button>
+    <Label *ngIf="message" [text]="message" class="notice"></Label>
+    <Label *ngIf="error" [text]="error" class="error"></Label>
+  </StackLayout>
+</ScrollView>

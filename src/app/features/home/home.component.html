@@ -1,0 +1,14 @@
+<ScrollView>
+  <StackLayout class="screen">
+    <Label text="Mi espacio de lectura" class="screen-title"></Label>
+    <Label text="Esta lista se actualiza reactivamente desde el Store de NgRx." class="subtitle" textWrap="true"></Label>
+    <ng-container *ngIf="reading$ | async as books">
+      <Label *ngIf="books.length === 0" text="Todavía no has empezado a leer ningún favorito." class="notice" textWrap="true"></Label>
+      <StackLayout *ngFor="let book of books" class="book-card">
+        <Label [text]="book.title" class="book-title"></Label>
+        <Label [text]="book.author + ' · ' + book.category" class="book-meta"></Label>
+        <Label [text]="book.description" textWrap="true" class="book-description"></Label>
+      </StackLayout>
+    </ng-container>
+  </StackLayout>
+</ScrollView>

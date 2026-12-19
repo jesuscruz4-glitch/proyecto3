@@ -1,0 +1,8 @@
+node_modules/
+platforms/
+hooks/
+*.log
+npm-debug.log*
+server/data/*.sqlite
+server/data/*.sqlite-journal
+.DS_Store

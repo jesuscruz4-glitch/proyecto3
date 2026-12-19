@@ -1,0 +1,9 @@
+<GridLayout rows="auto,*" class="app-shell">
+  <StackLayout row="0" orientation="horizontal" class="navigation">
+    <Button text="Inicio" (tap)="navigate('/home')"></Button>
+    <Button text="Buscar" (tap)="navigate('/search')"></Button>
+    <Button text="Favoritos" (tap)="navigate('/favorites')"></Button>
+    <Button text="Ajustes" (tap)="navigate('/settings')"></Button>
+  </StackLayout>
+  <page-router-outlet row="1"></page-router-outlet>
+</GridLayout>
